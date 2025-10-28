@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="UTF-8">
+        <title>La Pizza La Italiano</title>
+        <link rel="stylesheet" href="assets/css/style.css">
+        <link rel="shortcut icon" href="https://cdn-icons-png.flaticon.com/512/3595/3595458.png" type="image/x-icon">
+    </head>
+    <body>
+        <div id="container-form-order-pizza">
+            <div class="title-form-box">
+                <h3 class="title-form">La Pizza La Italiano</h3>
+            </div>
+            <div class="description-form">
+                <p class="description-text">Taste of a Real Pizza from a Real Italian</p>
+            </div>
+
+            <div class="form-box">
+                <p>Your Information</p>
+                <form action="output.php" method="post" id="pizza-order-form">
+                    <div id="name-field">
+                        <label for="name">Name:</label>
+                        <input type="text" id="name" name="name" required min="4" placeholder="At least 4 character">
+                    </div>
+
+                    <div id="address-field">
+                        <label for="address">Address:</label>
+                        <input type="text" id="address" name="address" required placeholder="Enter Your Address">
+                    </div>
+
+                    <div id="phone-field">
+                        <label for="phone">Telephone Number:</label>
+                        <input type="tel" id="phone" name="phone" required placeholder="Enter Your Phone Number">
+                    </div>
+
+                    <div id="email-field">
+                        <label for="email">Email:</label>
+                        <input type="email" id="email" name="email" required placeholder="Enter Your Email">
+                    </div>
+
+                    <div id="delivery-instruction-field">
+                        <label for="delivery-instruction">Delivery Instruction:</label>
+                        <textarea id="delivery-instruction" name="delivery-instruction" minlength="10" maxlength="400" rows="4" cols="40" required placeholder='Limit character and add placeholder text "No more than 400 character long"'></textarea>
+                    </div>
+
+                    <div id="pizza-specs">
+                        <p id="pizza-specs-title">Make Your Own Goddamn Pizza, I aint your Chef!</p>
+                        <span>Pizza Specs</span>
+                        <div id="pizza-crust-field">
+                            <p>Your Crust (Choose!)</p>
+                            <div id="classic-white-choice">
+                                <label for="classic-white">
+                                    <input type="radio" name="pizza-crust" value="Classic White" id="classic-white" /> Classic White
+                                </label>
+                            </div>
+                            <div id="multigrain-choice">
+                                <label for="multigrain">
+                                    <input type="radio" name="pizza-crust" value="Multigrain" id="multigrain" /> Multigrain
+                                </label>
+                            </div>
+                            <div id="cheese-stuffed-choice">
+                                <label for="cheese-stuffed">
+                                    <input type="radio" name="pizza-crust" value="Cheese Stuffed" id="cheese-stuffed" /> Cheese Stuffed
+                                </label>
+                            </div>
+                            <div id="mozzarella-choice">
+                                <label for="mozzarella">
+                                    <input type="radio" name="pizza-crust" value="Mozzarella" id="mozzarella" /> Mozzarella
+                                </label>
+                            </div>
+                            <div id="tomato-sauce-choice">
+                                <label for="tomato-sauce">
+                                    <input type="radio" name="pizza-crust" value="Tomato Sauce" id="tomato-sauce" /> Tomato Sauce
+                                </label>
+                            </div>
+                        </div>
+
+                        <div id="toppings-fied">
+                            <p>Toppings (Choose Whatever you like!)</p>
+                            <div id="papperoni-choice">
+                                <label for="papperoni">
+                                    <input type="checkbox" name="toppings[]" id="papperoni" value="Papperoni"> Papperoni
+                                </label>
+                            </div>
+                            <div id="basil-choice">
+                                <label for="basil">
+                                    <input type="checkbox" name="toppings[]" id="basil" value="Basil"> Basil
+                                </label>
+                            </div>
+                            <div id="sausage-choice">
+                                <label for="sausage">
+                                    <input type="checkbox" name="toppings[]" id="sausage" value="Sausage"> Sausage
+                                </label>
+                            </div>
+                            <div id="tomato-sauce-choice">
+                                <label for="tomato-sauce">
+                                    <input type="checkbox" name="toppings[]" id="tomato-sauce" value="Tomato Sauce"> Tomato Sauce
+                                </label>
+                            </div>
+                            <div id="anchovies-choice">
+                                <label for="anchovies">
+                                    <input type="checkbox" name="toppings[]" id="anchovies" value="Anchovies"> Anchovies
+                                </label>
+                            </div>
+                            <div id="mushroom-choice">
+                                <label for="mushroom">
+                                    <input type="checkbox" name="toppings[]" id="mushroom" value="Mushroom"> Mushroom
+                                </label>
+                            </div>
+                        </div>
+
+                        <div id="quantity-field">
+                            <p>Quantity</p>
+                            <label for="quantity">
+                                How many Pizza you want? :<input type="number" id="quantity" name="quantity" min="1">
+                            </label>
+                        </div>
+
+                        <div class="button-group">
+                            <button type="submit" name="submit">GIVE ME THE PIZZA G!</button>
+                            <button type="reset" name="reset">Restart</button>
+                        </div>
+                    </div>                    
+                </form>
+            </div>
+        </div>
+    </body>
+</html>

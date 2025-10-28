@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Elevendays - Kaos Unisex</title>
+    <style>
+        body {
+            font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+            margin: 0;
+            padding: 20px;
+            background-color: #000000;
+        }
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            background-color: #fff;
+            padding: 30px;
+            border-radius: 8px;
+            box-shadow: 0 0 40px rgba(255, 255, 255, 0.76);
+        }
+        .product-detail {
+            display: flex;
+            gap: 20px;
+        }
+        .product-image {
+            flex: 1;
+        }
+        .product-image img {
+            width: 100%;
+            height: auto;
+            border-radius: 6px;
+        }
+        .product-info {
+            flex: 1;
+        }
+        .rating {   
+            color: rgb(255, 215, 156);
+            font-size: 1.2em;
+            margin-bottom: 10px;
+        }
+        .rating span {
+            color: #333;
+            font-size: 0.8em;
+            margin-left: 10px;
+        }
+        h1 {
+            color: #333;
+            margin-top: 0;
+        }
+        .price {
+            font-size: 2em;
+            color:  #ff0015;
+            font-weight: bold;
+            margin-bottom: 20px;
+        }
+        .variant-option label {
+            display: block;
+            font-weight: bold;
+            margin-bottom: 10px;
+            color: #555;
+        }
+        .variant-buttons button {
+            padding: 8px 15px;
+            margin-right: 10px;
+            border: 1px solid #ccc;
+            background-color: #f9f9f9;
+            cursor: pointer;
+            border-radius: 4px;
+        }
+        .variant-buttons button.selected {
+            border-color: #000000;
+            background-color: #007bff;
+            font-weight: bold;
+        }
+        .actions button {
+            width: 100%;
+            padding: 12px;
+            background-color: #007bff;
+            color: white;
+            border: none;
+            border-radius: 4px;
+            cursor: pointer;
+            font-size: 1.1em;
+            margin-top: 20px;
+        }
+        .reviews {
+            margin-top: 40px;
+            border-top: 1px solid #eee;
+            padding-top: 20px;
+        }
+        .review-item {
+            border: 1px solid #ddd;
+            padding: 15px;
+            border-radius: 6px;
+            margin-bottom: 15px;
+            background-color: #fafafa;
+        }
+        .reviewer-name {
+            font-weight: bold;
+            color: #333;
+        }
+        .review-rating {
+            color: gold;
+            margin-top: 5px;
+            font-size: 1em;
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <div class="product-detail">
+        <div class="product-image">
+            <img src="https://down-id.img.susercontent.com/file/id-11134207-7r98o-ll1t5oz5j8e867" alt="Kaos Polos Premium">
+        </div>
+
+        <div class="product-info">
+            <div class="rating">
+                ★★★★★ 
+                <span>4.8 (124 Ulasan)</span>
+            </div>
+
+            <h1>Kaos Distro Elevendays</h1>
+            <p class="price">Rp 95.000</p>
+
+            <div class="variant-option">
+                <label for="material-select">Pilih Bahan:</label>
+                <div class="variant-buttons">
+                    <button>Cotton Combed 30s</button>
+                    <button class="selected">Cotton Bamboo</button>
+                    <button>Dry Fit (Sport)</button>
+                </div>
+            </div>
+
+            <p style="margin-top: 20px;">
+                <strong>Deskripsi Singkat:</strong> Kaos polos berbahan katun 30s yang lembut dan menyerap keringat. Tersedia dalam berbagai ukuran dan warna. Cocok untuk penggunaan sehari-hari.
+            </p>
+
+            <div class="actions">
+                <button type="submit" name="submit">Tambah ke Keranjang</button>
+            </div>
+        </div>
+    </div>
+
+    <div class="reviews">
+        <h2>Ulasan Pelanggan (124)</h2>
+        
+        <div class="review-item">
+            <span class="reviewer-name">Budi Santoso</span>
+            <div class="review-rating">★★★★★</div>
+            <p>Bahan kaosnya sangat adem dan nyaman dipakai. Ukuran pas sesuai deskripsi. Pengiriman cepat. Sangat puas!</p>
+        </div>
+
+        <div class="review-item">
+            <span class="reviewer-name">Citra Dewi</span>
+            <div class="review-rating">★★★★☆</div>
+            <p>Kualitasnya bagus, tapi warna yang saya pesan sedikit berbeda dari foto. Overall oke.</p>
+        </div>
+
+        </div>
+</div>
+
+</body>
+</html>

@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Profil Multimedia Saya - [Nama Anda]</title>
+    <style>
+        /* Gaya CSS untuk Tampilan */
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #e9eff5;
+            color: #333;
+        }
+
+        .container {
+            width: 90%;
+            max-width: 1000px;
+            margin: 40px auto;
+            background: #fff;
+            padding: 30px;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+            border-radius: 10px;
+        }
+
+        header {
+            text-align: center;
+            padding-bottom: 20px;
+            margin-bottom: 30px;
+            border-bottom: 3px solid #007bff;
+        }
+
+        header h1 {
+            color: #007bff;
+            font-size: 2.5em;
+            margin-bottom: 5px;
+        }
+
+        .section {
+            margin-bottom: 40px;
+            padding: 20px;
+            border: 1px solid #ddd;
+            border-radius: 8px;
+            background-color: #f9f9f9;
+        }
+
+        .section h2 {
+            color: #333;
+            border-bottom: 2px solid #ccc;
+            padding-bottom: 10px;
+            margin-bottom: 20px;
+        }
+
+        /* Gaya Khusus Foto */
+        .profile-photo {
+            display: block;
+            width: 200px;
+            height: 200px;
+            border-radius: 50%;
+            object-fit: cover;
+            margin: 0 auto 15px auto;
+            border: 5px solid #007bff;
+        }
+
+        /* Gaya Khusus Video */
+        .video-wrapper {
+            position: relative;
+            padding-bottom: 56.25%;
+            /* Rasio 16:9 */
+            height: 0;
+            overflow: hidden;
+            max-width: 100%;
+            background: #000;
+            margin-top: 15px;
+        }
+
+        .video-wrapper iframe {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            border: 0;
+        }
+
+        /* Gaya Tautan Download */
+        .download-link {
+            display: inline-block;
+            background-color: #28a745;
+            color: white;
+            padding: 10px 20px;
+            text-decoration: none;
+            border-radius: 5px;
+            margin-top: 10px;
+            transition: background-color 0.3s;
+        }
+
+        .download-link:hover {
+            background-color: #218838;
+        }
+
+        footer {
+            text-align: center;
+            padding-top: 20px;
+            border-top: 1px solid #ccc;
+            margin-top: 30px;
+            color: #777;
+            font-size: 0.9em;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="container">
+        <header>
+            <img class="profile-photo" src="assets/img/WhatsApp Image 2025-10-19 at 20.23.55_29de292a.jpg"
+                alt="Foto Profil Ihsan Rabbani">
+            <h1>Ihsan Rabbani</h1>
+            <p>"Fly home buddy, I wear cologne</p>
+        </header>
+
+        <section class="section">
+            <h2>About me</h2>
+            <p>
+                Saya adalah seorang Mahasiswa Dari Sekolah Tinggi Teknologi Nurul Fikri. Saya memiliki ketertarikan
+                bidang yaitu Web Designer dan Saya juga mempunayai skill lain yaitu Graphic Designer. Dengan pengalaman
+                lebih dari 1 bulan di bidang Web Designer dan juga 3 tahun pengalaman menjadi Graphic Designer, saya
+                siap untuk Menjadi Web Developer skaligus menjadi Graphic Designer.
+            </p>
+        </section>
+
+        <section class="section">
+            <h2>Video Project</h2>
+            <p>ini adalah projek web saya untuk kedepan nya:</p>
+
+            <div class="video-wrapper">
+                <iframe src="assets/vid/Monkey Circle Meme (Super Mario World ending).mp4"
+                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                    allowfullscreen>
+                </iframe>
+            </div>
+        </section>
+
+        <section class="section">
+            <h2>My Other Art Project</h2>
+            <p>Berikut adalah foto hasil editan gfx menggunakan alight motion:</p>
+
+            <div style="text-align: center; margin-top: 20px;">
+                <img src="assets/img/HarleyGD.jpg" alt="Foto Profesional"
+                    style="max-width: 100%; height: auto; border-radius: 8px; margin-bottom: 15px;">
+
+                <a class="download-link" href="assets/img/HarleyGD.jpg" download="Harley Davidson Graphic Design.jpg">
+                    Unduh Foto
+                </a>
+            </div>
+
+            <p style="margin-top: 15px; font-size: 0.9em; color: #666;">
+                Klik tautan di atas untuk mengunduh foto ini untuk kebutuhan pers, wawancara, atau profil.
+            </p>
+        </section>
+
+        <section>
+            <p>Info lebih lanjut</p>
+            <ol>
+                <li><a href="CV.html">CV Saya</a></li>
+                <li><a href="order-pizza/index.html">Order Pizza Disini!!</a></li>
+                <li><a href="order-produk/index.html">Velg Impor Berkualitas!!</a></li>
+            </ol>
+        </section>
+
+        <footer>
+            Kontak: <a href="mailto:[email@contoh.com]">iihsanrabbaniicampus@gmail.com</a> | &copy; 2025 Ihsan Rabbani
+        </footer>
+    </div>
+
+</body>
+
+</html>

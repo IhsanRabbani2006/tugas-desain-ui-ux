@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="UTF-8">
+        <title>RAYS WHEEL COMPANY</title>
+        <link rel="stylesheet" href="assets/css/style.css">
+        <link rel="shortcut icon" href="https://images.seeklogo.com/logo-png/51/1/rays-logo-png_seeklogo-511248.png" type="image/x-icon">
+    </head>
+    <body>
+        <div id="container-form-order-pizza">
+            <div class="title-form-box">
+                <h3 class="title-form">RAYS WHEEL COMPANY</h3>
+            </div>
+            <div class="description-form">
+                <p class="description-text">Make your car look cooler than before!</p>
+            </div>
+
+            <div class="form-box">
+                <p>Your Information</p>
+                <form action="output.php" method="post" id="pizza-order-form">
+                    <div id="name-field">
+                        <label for="name">Name:</label>
+                        <input type="text" id="name" name="name" required min="4" placeholder="At least 4 character">
+                    </div>
+
+                    <div id="address-field">
+                        <label for="address">Address:</label>
+                        <input type="text" id="address" name="address" required placeholder="Enter Your Address">
+                    </div>
+
+                    <div id="phone-field">
+                        <label for="phone">Telephone Number:</label>
+                        <input type="tel" id="phone" name="phone" required placeholder="Enter Your Phone Number">
+                    </div>
+
+                    <div id="email-field">
+                        <label for="email">Email:</label>
+                        <input type="email" id="email" name="email" required placeholder="Enter Your Email">
+                    </div>
+
+                    <div id="delivery-instruction-field">
+                        <label for="delivery-instruction">Delivery Instruction:</label>
+                        <textarea id="delivery-instruction" name="delivery-instruction" minlength="10" maxlength="400" rows="4" cols="40" required placeholder='Limit character and add placeholder text "No more than 400 character long"'></textarea>
+                    </div>
+
+                    <div id="rims-specs">
+                        <p id="rims-specs-title">Select your own custom Rims!</p>
+                        <span>Rims Specs</span>
+                        <div id="rims-type-field">
+                            <p>Choose Your Rim Type!</p>
+                            <div id="te37-choice">
+                                <label for="te37">
+                                    <input type="radio" name="rims-type" value="Te37" id="te37" /> TE37 Ultra M-SPEC
+                                </label>
+                            </div>
+                            <div id="ce28n-plus-choice">
+                                <label for="ce28n-plus">
+                                    <input type="radio" name="rims-type" value="Ce28n Plus" id="ce28n-plus" /> CE28N-PLUS
+                                </label>
+                            </div>
+                            <div id="g16-choice">
+                                <label for="g16">
+                                    <input type="radio" name="rims-type" value="G16" id="g16" /> G16 M-SPEC
+                                </label>
+                            </div>
+
+                        <div id="lug-nuts-and-sticker-field">
+                            <p>Make some extra modification for your Rims!</p>
+                            <div id="chromate-lug-nuts-choice">
+                                <label for="chromate-lug-nuts">
+                                    <input type="checkbox" name="lug-nuts-and-sticker[]" id="chromate-lug-nuts" value="Chromate Lug Nuts"> Chromate Lug Nuts
+                                </label>
+                            </div>
+                            <div id="gold-lug-nuts-choice">
+                                <label for="gold-lug-nuts">
+                                    <input type="checkbox" name="lug-nuts-and-sticker[]" id="gold-lug-nuts" value="Gold Lug Nuts"> Gold Lug Nuts
+                                </label>
+                            </div>
+                            <div id="black-lug-nuts-choice">
+                                <label for="black-lug-nuts">
+                                    <input type="checkbox" name="lug-nuts-and-sticker[]" id="black-lug-nuts" value="Black Lug Nuts"> Black Lug Nuts
+                                </label>
+                            </div>
+                            <div id="rays-sticker1-choice">
+                                <label for="rays-sticker1">
+                                    <input type="checkbox" name="lug-nuts-and-sticker[]" id="rays-sticker1" value="Rays Sticker1"> RAYS Sticker1
+                                </label>
+                            </div>
+                            <div id="rays-sticker2-choice">
+                                <label for="rays-sticker2">
+                                    <input type="checkbox" name="lug-nuts-and-sticker[]" id="rays-sticker2" value="Rays Sticker2"> RAYS Sticker2
+                                </label>
+                            </div>
+
+                        <div id="quantity-field">
+                            <p>Quantity</p>
+                            <label for="quantity">
+                                How many Rims u want to request? :<input type="number" id="quantity" name="quantity" min="2">
+                            </label>
+                        </div>
+
+                        <div class="button-group">
+                            <button type="submit" name="submit">ORDER RIMS!</button>
+                            <button type="reset" name="reset">Restart</button>
+                        </div>
+                    </div>                    
+                </form>
+            </div>
+        </div>
+    </body>
+</html>

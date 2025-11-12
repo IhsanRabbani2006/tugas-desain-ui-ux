@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FORM KELOLA MASJID</title>
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+    <div id="container">
+        <div class="form-box">
+            <div class="h1">
+                <h1>FORM KELOLA MASJID</h1>
+            </div>
+            <form action="/submit-masjid" method="post" >
+                <div id="nama-masjid">
+                    <label for="nama-masjid-field">Nama Masjid:</label><br>
+                    <input type="text" id="nama-masjid" name="nama-masjid" required placeholder="Nama masjid anda"><br><br>
+                </div>
+                <div id="kecamatan">
+                     <label for="kecamatan-masjid-field">Kecamatan:</label><br>
+                        <div class="kecamatan-options">
+                             <select id="kecamatan-masjid" name="kecamatan-masjid" required>
+                                <option value="" disabled selected>Pilih Kecamatan</option>
+                                <option value="cicendo">Cicendo</option>
+                                <option value="bandung kidul">Bandung Kidul</option>
+                                <option value="lengkong">Lengkong</option>
+                                <option value="batununggal">Batununggal</option>
+                                <option value="ujung berung">Ujung Berung</option>
+                             </select><br>
+                </div>
+
+                <div id="kelurahan">
+                     <label for="kelurahan-masjid-field">Kelurahan:</label>
+                        <div>
+                             <select id="kelurahan-masjid" name="kelurahan-masjid" required>
+                                 <option value="" disabled selected>Pilih Kelurahan</option>
+                                 <option value="pasir kaliki">Pasir Kaliki</option>
+                                 <option value="sukajadi">Sukajadi</option>
+                                 <option value="cicadas">Cicadas</option>
+                                 <option value="sukapakir">Sukapakir</option>
+                                 <option value="nanjung">Nanjung</option>
+                             </select><br>
+                        </div>
+                </div>
+
+                <div id="deskripsi-fasilitas">
+                    <label for="deskripsi-fasilitas-field">Deskripsi Fasilitas:</label>
+                    <textarea name="deskripsi-fasilitas" id="deskripsi-fasilitas" minlength="10" maxlength="400" rows="4" cols="40" required placeholder='"Tulislah Fasillitas yang ada di masjid"'></textarea><br>
+                </div>    
+
+                <div id="dkm-masjid">
+                    <label for="dkm-masjid-field">Pengurus DKM:</label>
+                    <input type="text" id="dkm-masjid" name="dkm-masjid" required placeholder="DKM masjid anda"><br>
+                </div>
+
+                <div id="no-telp">
+                    <label for="no-telp-field">No. HP/Telpon:</label>
+                    <input type="tel" id="no-telp" name="no-telp" required placeholder="No. HP/Telpon anda"><br>
+                </div>    
+
+                <div id="email">
+                    <label for="email-field">Email:</label>
+                    <input type="email" id="email" name="email" required placeholder="Email anda"><br>
+                </div>    
+
+                <div id="alamat-web">
+                    <label for="alamat-web-field">Alamat Web:</label>
+                    <input type="text" id="alamat-masjid" name="alamat-masjid" required placeholder="http://"><br>
+                </div>
+
+                <div id="alamat-masjid">
+                    <label for="alamat-masjid-field">Alamat Masjid:</label>
+                    <input type="text" id="alamat-masjid" name="alamat-masjid" required placeholder="Alamat Masjid"><br>
+                </div>
+
+                <div id="gatau-ini-field">
+                    <label for="gatau-ini-field">Latitude, Longitude</label>
+                    <input type="text" id="dkm-masjid" name="dkm-masjid" required><br>
+                </div>
+
+                <div>
+                    <div class="button-group">
+                        <button type="submit">Submit</button>
+                        <button type="update">Update</button>
+                        <button type="hapus">Hapus</button>
+                    </div>
+                </div>
+             </form>
+        </div>
+    </div>
+</body>
+</html>

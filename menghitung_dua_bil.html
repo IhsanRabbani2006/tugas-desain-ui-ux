@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Penjumlahan Dua Bilangan</title>
+</head>
+<body>
+    <h2>Penjumlahan Dua Bilangan</h2>
+
+    <input type="number" id="bil1" onchange="hitungJumlah()" placeholder="Masukkan bilangan pertama"><br><br>
+
+    <span>+</span><br><br>
+
+    <input type="number" id="bil2" onchange="hitungJumlah()" placeholder="Masukkan bilangan kedua"><br><br>
+
+    <span>=</span><br><br>
+
+    <input type="text" id="hasil" readonly style="font-size:20px; width:150px;">
+    
+    <script>
+        function hitungJumlah() {
+            let a = parseFloat(document.getElementById("bil1").value) || 0;
+            let b = parseFloat(document.getElementById("bil2").value) || 0;
+
+            let jumlah = a + b;
+
+            document.getElementById("hasil").value = jumlah;
+        }
+    </script>
+</body>
+</html>
